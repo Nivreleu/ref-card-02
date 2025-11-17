@@ -8,7 +8,6 @@ RUN npm install
 
 COPY . .
 
-# Build production-ready React app
 RUN npm run build
 
 
